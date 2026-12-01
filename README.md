@@ -8,7 +8,7 @@ prediction.
 
 ## Live Demo
 
--   **Streamlit App:** [Replace this with your deployed Streamlit URL](https://sentiment-analysis-systemv7imdb98.streamlit.app/).
+-   **Streamlit App:** https://sentiment-analysis-systemv7imdb98.streamlit.app/
 
 ## Features
 
