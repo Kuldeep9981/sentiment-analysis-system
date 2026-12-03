@@ -85,10 +85,6 @@ Two vectorizers (Bag of Words and TF-IDF, both with `max_features=10000`) were c
 ![Confusion matrix](confusion_matrix.png)
 
 
-### Error analysis
-
-`<ADD 3-5 EXAMPLES OF MISCLASSIFIED REVIEWS AND WHY THEY FAILED, e.g. sarcasm, mixed opinions>`
-
 ## API Usage
 
 ### Endpoint
@@ -184,23 +180,18 @@ To use a local backend, change the API URL in `app.py` to `http://127.0.0.1:8000
 
 ## Limitations
 
-- The model was trained on movie reviews, so performance on other domains (product reviews, social media, news) has not been validated.
-- Bag-of-words style features cannot reliably capture sarcasm, irony or long-range context.
+- The model was trained exclusively on movie reviews, so it performs well on that domain but may generalize poorly to other domains, such as product reviews, social media posts or news, where vocabulary and writing style differ.
 - Predictions are model outputs and can be wrong.
 
 ## Future Improvements
 
 - Add n-grams (1, 2) and hyperparameter tuning with cross-validation
-- Return a confidence score with each prediction
-- Add model explainability (top positive and negative words)
 - Compare against a transformer model such as DistilBERT
 - Add a `/health` endpoint, tests and a Dockerfile
 
 ## Author
 
 **Kuldeep Patidar**
-`<ADD LINKEDIN / GITHUB / EMAIL>`
+`< [Linkedin](www.linkedin.com/in/kuldeep-patidar-mp14) / [GITHUB](https://github.com/Kuldeep9981) / [EMAIL](kuldeep.patidar2418@gmail.com)>`          
 
-## License
 
-`<ADD A LICENSE, e.g. MIT, and include a LICENSE file>`
