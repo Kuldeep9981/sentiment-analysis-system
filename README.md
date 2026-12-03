@@ -9,7 +9,7 @@ An end-to-end NLP project that classifies movie reviews as **positive** or **neg
 
 | Component | Link |
 |---|---|
-| Streamlit app | ![Streamlit app screenshot](streamlit_app.png)
+| Streamlit app | https://sentiment-analysis-systemv7imdb98.streamlit.app/ |
 | API base URL | https://imdb-sentiment-analysis-api-wkuk.onrender.com |
 | API docs (Swagger) | https://imdb-sentiment-analysis-api-wkuk.onrender.com/docs |
 
@@ -17,7 +17,7 @@ An end-to-end NLP project that classifies movie reviews as **positive** or **neg
 
 ## Screenshot
 
-`<ADD A SCREENSHOT OR GIF OF THE STREAMLIT APP HERE>`
+![Streamlit app screenshot](streamlit_app.png)
 
 ## Project Overview
 
@@ -82,7 +82,8 @@ Two vectorizers (Bag of Words and TF-IDF, both with `max_features=10000`) were c
 | Negative | 0.91 | 0.88 | 0.90 | 4,961 |
 | Positive | 0.89 | 0.91 | 0.90 | 5,039 |
 
-`<ADD THE CONFUSION MATRIX IMAGE FROM YOUR NOTEBOOK>`
+![Confusion matrix](confusion_matrix.png)
+
 
 ### Error analysis
 
