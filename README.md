@@ -192,6 +192,7 @@ To use a local backend, change the API URL in `app.py` to `http://127.0.0.1:8000
 ## Author
 
 **Kuldeep Patidar**
-`< [Linkedin](www.linkedin.com/in/kuldeep-patidar-mp14) / [GITHUB](https://github.com/Kuldeep9981) / [EMAIL](kuldeep.patidar2418@gmail.com)>`          
+[Linkedin] www.linkedin.com/in/kuldeep-patidar-mp14 / [GITHUB] https://github.com/Kuldeep9981 /
+EMAIL kuldeep.patidar2418@gmail.com    
 
 
