@@ -12,6 +12,7 @@ An end-to-end NLP project that classifies movie reviews as **positive** or **neg
 | Streamlit app | https://sentiment-analysis-systemv7imdb98.streamlit.app/ |
 | API base URL | https://imdb-sentiment-analysis-api-wkuk.onrender.com |
 | API docs (Swagger) | https://imdb-sentiment-analysis-api-wkuk.onrender.com/docs |
+| API backend GitHub URL | https://github.com/Kuldeep9981/imdb-sentiment-analysis-api |
 
 > The API runs on a free Render instance, so the first request after a period of inactivity can take up to a minute while the service wakes up.
 
